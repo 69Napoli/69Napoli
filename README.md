@@ -1,6 +1,6 @@
-<a href="https://www.yara-x.com"><img src="assets/banner.png" alt="YARA.X. Something looks suspicious? Find out what it does. 56 free security tools." width="100%"></a>
+<a href="https://www.yara-x.com"><img src="assets/banner.png" alt="YARA.X. Something looks suspicious? Find out what it does. 50+ free security tools." width="100%"></a>
 
-I'm Napoli, and I build **[YARA.X](https://www.yara-x.com)**: 56 free tools for looking into suspicious files, links, commands and packages. No account, nothing to install.
+I'm Napoli, and I build **[YARA.X](https://www.yara-x.com)**: 50+ free tools for looking into suspicious files, links, commands and packages. No account, nothing to install.
 
 ### Try it
 
